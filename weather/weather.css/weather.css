@@ -1,0 +1,110 @@
+/* Reset y layout básico */
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    min-height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #ffe0f0, #d0fff0, #e0d0ff); /* Rosa pastel, verde turquesa, lila */
+    color: #333;
+}
+
+/* Header */
+.header {
+    background-color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 2em;
+}
+
+/* Main */
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+}
+
+/* Weather App */
+.weather-app {
+    background-color: rgba(255, 255, 255, 0.35);
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+}
+
+/* Search */
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+#city-input {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px 0 0 8px;
+    width: 70%;
+}
+
+#search-button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    background-color: #ffb6c1; /* Rosa pastel */
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#search-button:hover {
+    background-color: #ff99aa;
+}
+
+/* Current Weather */
+.current-weather {
+    background-color: rgba(255, 255, 255, 0.55);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+/* Forecast */
+.forecast {
+    padding: 10px 0;
+}
+
+.day-card {
+    background-color: rgba(255, 255, 255, 0.45);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+/* Footer */
+.footer {
+    background-color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.9em;
+}
+
+.weather-icon {
+    width: 50px;
+    height: 50px;
+}
